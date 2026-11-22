@@ -163,7 +163,10 @@ venv\Scripts\activate        # Windows
 # source venv/bin/activate   # macOS/Linux
 
 # 2. Install dependencies
-pip install .
+pip install -e .
+
+# Installing with optional dependencies
+pip install -e ".[dev]"
 
 # 3. Add your .env file (see Configuration above)
 
@@ -174,6 +177,13 @@ fastapi dev app/main.py
 The API will be available at `http://localhost:8000`.  
 Interactive docs: `http://localhost:8000/docs`
 
+---
+
+## Docker deployment
+
+```bash
+docker run -d --name doc-qa-container -p 8000:8000 --env-file .env doc-qa-backend:latest
+```
 ---
 
 ## Development

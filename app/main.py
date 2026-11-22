@@ -16,4 +16,4 @@ app.include_router(routers)
 
 @app.get("/")
 async def root():
-    return {"message": "Hello World"}
+    return "Server is running"
