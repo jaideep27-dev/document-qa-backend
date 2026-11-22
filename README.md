@@ -144,13 +144,13 @@ Create a `.env` file in the project root:
 
 ```env
 GOOGLE_API_KEY=your_google_api_key_here
-GOOGLE_MODEL=gemini-2.0-flash
+GOOGLE_MODEL=gemini-3.5-flash-lite
 ```
 
 | Variable         | Required | Description                         |
 |------------------|----------|-------------------------------------|
 | `GOOGLE_API_KEY` | ✅       | Google AI API key for Gemini        |
-| `GOOGLE_MODEL`   | ✅       | Gemini model name (e.g. `gemini-2.0-flash`) |
+| `GOOGLE_MODEL`   | ✅       | Gemini model name (e.g. `gemini-3.5-flash-lite`) |
 
 ---
 
